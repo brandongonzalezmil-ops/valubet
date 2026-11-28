@@ -160,7 +160,7 @@ def _conn():  # El "_" al inicio indica "función de uso interno"
         CREATE TABLE IF NOT EXISTS apuestas (
             id INTEGER PRIMARY KEY AUTOINCREMENT,  -- número único, sube solo
             fecha TEXT,                            -- fecha de la apuesta
-            partido TEXT,                          -- ej. "Millonarios vs Santa Fe"
+            partido TEXT,                          -- ej. "America vs Nacional"
             mercado TEXT,                          -- ej. "Over 2.5 Goles"
             cuota REAL,                            -- número con decimales
             monto REAL,                            -- dinero apostado
