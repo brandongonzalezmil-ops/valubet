@@ -53,14 +53,14 @@ from database import (
 # Define título de la pestaña del navegador, ícono y ancho del contenido.
 # IMPORTANTE: debe ser el primer comando de Streamlit del programa.
 st.set_page_config(
-    page_title="ValuBet - Analizador de Partidos",  # Texto de la pestaña
-    page_icon="⚽",  # Emoji de la pestaña
+    page_title="Analizador de Partidos - porcentuales",  # Texto de la pestaña
+    page_icon=" ",  # Emoji de la pestaña
     layout="centered",  # "centered" = contenido en el centro (vs "wide")
 )
 
 init_db()  # Llama la función que prepara la base de datos manual
 
-st.title("⚽ ValuBet - Analizador de Partidos")  # Título grande de la página
+st.title("Analizador de Partidos - porcentuales")  # Título grande de la página
 st.write(  # st.write muestra texto normal en la página
     "Probabilidades calculadas por el modelo estadístico a partir de los "
     "datos de la API (sin depender de cuotas de casas de apuestas)."
